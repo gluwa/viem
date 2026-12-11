@@ -2,7 +2,7 @@ import { defineChain } from '../../utils/chain/defineChain.js'
 
 export const creditCoin3Devnet = /*#__PURE__*/ defineChain({
   id: 102032,
-  name: 'Creditcoin Devnet',
+  name: 'CTC Chain Devnet',
   nativeCurrency: { name: 'Devnet CTC', symbol: 'devCTC', decimals: 18 },
   rpcUrls: {
     default: {
